@@ -1,0 +1,72 @@
+"Cause","Males","Females","Persons"
+"Acute upper respiratory infections (J00-J06)",3,0,3
+"Acute nasopharyngitis [common cold] (J00)",0,0,0
+"Acute sinusitis (J01)",0,0,0
+"Acute pharyngitis (J02)",0,0,0
+"Acute tonsillitis (J03)",0,0,0
+"Acute laryngitis and tracheitis (J04)",0,0,0
+"Acute obstructive laryngitis [croup] and epiglottitis (J05)",1,0,3
+"Acute upper respiratory infections of multiple and unspecified sites (J06)",0,0,0
+"Influenza and pneumonia (J09-J18)",17,16,33
+"Influenza due to certain identified influenza virus (J09)",0,0,0
+"Influenza due to other identified influenza virus (J10)",1,4,6
+"Influenza, virus not identified (J11)",0,2,2
+"Viral pneumonia, not elsewhere classified (J12)",2,1,3
+"Pneumonia due to Streptococcus pneumoniae (J13)",0,0,0
+"Pneumonia due to Haemophilus influenzae (J14)",0,0,0
+"Bacterial pneumonia, not elsewhere classified (J15)",3,0,1
+"Pneumonia due to other infectious organisms, not elsewhere classified (J16)",0,0,0
+"Pneumonia, organism unspecified (J18)",12,9,21
+"Other acute lower respiratory infections (J20-J22)",3,0,4
+"Acute bronchitis (J20)",0,0,0
+"Acute bronchiolitis (J21)",0,0,0
+"Unspecified acute lower respiratory infection (J22)",1,0,1
+"Other diseases of upper respiratory tract (J30-J39)",0,0,0
+"Vasomotor and allergic rhinitis (J30)",0,0,0
+"Chronic rhinitis, nasopharyngitis and pharyngitis (J31)",0,0,0
+"Chronic sinusitis (J32)",0,0,0
+"Nasal polyp (J33)",0,0,0
+"Other disorders of nose and nasal sinuses (J34)",0,0,0
+"Chronic diseases of tonsils and adenoids (J35)",0,0,0
+"Peritonsillar abscess (J36)",0,0,0
+"Chronic laryngitis and laryngotracheitis (J37)",0,0,0
+"Diseases of vocal cords and larynx, not elsewhere classified (J38)",0,0,0
+"Other diseases of upper respiratory tract (J39)",0,0,0
+"Chronic lower respiratory diseases (J40-J47)",44,46,90
+"Bronchitis, not specified as acute or chronic (J40)",0,0,0
+"Simple and mucopurulent chronic bronchitis (J41)",0,0,0
+"Unspecified chronic bronchitis (J42)",0,0,0
+"Emphysema (J43)",3,3,5
+"Other chronic obstructive pulmonary disease (J44)",38,36,74
+"Asthma (J45)",3,6,7
+"Status asthmaticus (J46)",0,0,0
+"Bronchiectasis (J47)",4,1,2
+"Lung diseases due to external agents (J60-J70)",8,10,18
+"Coalworker's pneumoconiosis (J60)",0,0,0
+"Pneumoconiosis due to asbestos and other mineral fibres (J61)",0,0,0
+"Pneumoconiosis due to dust containing silica (J62)",0,0,0
+"Pneumoconiosis due to other inorganic dusts (J63)",0,0,0
+"Unspecified pneumoconiosis (J64)",0,0,0
+"Pneumoconiosis associated with tuberculosis (J65)",0,0,0
+"Airway disease due to specific organic dust (J66)",0,0,0
+"Hypersensitivity pneumonitis due to organic dust (J67)",0,2,3
+"Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours (J68)",0,0,0
+"Pneumonitis due to solids and liquids (J69)",8,9,17
+"Respiratory conditions due to other external agents (J70)",0,0,0
+"Other respiratory diseases principally affecting the interstitium (J80-J84)",13,13,26
+"Adult respiratory distress syndrome (J80)",0,0,0
+"Pulmonary oedema (J81)",0,0,0
+"Pulmonary eosinophilia, not elsewhere classified (J82)",0,0,0
+"Other interstitial pulmonary diseases (J84)",13,13,26
+"Suppurative and necrotic conditions of lower respiratory tract (J85-J86)",0,0,0
+"Abscess of lung and mediastinum (J85)",0,0,0
+"Pyothorax (J86)",0,0,0
+"Other diseases of pleura (J90-J94)",0,3,4
+"Pleural effusion, not elsewhere classified (J90)",0,3,1
+"Pleural plaque (J92)",0,0,0
+"Pneumothorax (J93)",0,0,0
+"Other pleural conditions (J94)",0,0,0
+"Other diseases of the respiratory system (J95-J99)",0,2,1
+"Postprocedural respiratory disorders, not elsewhere classified (J95)",0,0,0
+"Respiratory failure, not elsewhere classified (J96)",0,0,0
+"Other respiratory disorders (J98)",0,4,2
