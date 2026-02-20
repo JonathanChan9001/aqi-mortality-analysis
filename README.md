@@ -1,4 +1,4 @@
-# Air Quality & Respiratory Disease Analytics Dashboard (2023)
+# Air Quality & Respiratory Disease Analytics Dashboard
 
 > An interactive R Shiny dashboard analysing the impact of air quality on respiratory disease mortality across the **Australian Capital Territory (ACT)** and **New South Wales (NSW)** in 2023.
 
